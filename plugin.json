@@ -1,6 +1,6 @@
 {
   "name": "ai-pdf-editor",
-  "displayName": "AI PDF Editor - Chỉnh sửa, chuyển đổi và tóm tắt PDF",
+  "displayName": "AI PDF Editor - Edit, convert, and summarize PDF documents | Chỉnh sửa, chuyển đổi và tóm tắt PDF",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-pdf-editor",
   "homepage": "https://github.com/vbc-official/ai-pdf-editor",
-  "description": "Chỉnh sửa, chuyển đổi và tóm tắt PDF. Dành cho Nhân viên văn phòng.",
+  "description": "Edit, convert, and summarize PDF documents. Chỉnh sửa, chuyển đổi và tóm tắt PDF. Target: Office Staff / Nhân viên văn phòng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Tóm tắt nhanh tài liệu dài: Hợp đồng, báo cáo tài chính, thông tư, hồ sơ thầu, biên bản họp định dạng PDF cần rút gọn thành Executive Summary và Action Items",

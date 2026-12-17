@@ -14,6 +14,8 @@ metadata:
 
 # AI PDF Editor
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng xử lý toàn diện tài liệu PDF cho môi trường văn phòng: từ nhận diện PDF văn bản gốc (native) hay PDF quét (scanned/OCR), trích xuất nội dung chính xác tiếng Việt có dấu, bảo toàn cấu trúc bảng biểu, đến tóm tắt điều hành, chuyển đổi định dạng (Markdown, Word, CSV/Excel) và thao tác biên tập (gộp, tách, che mờ dữ liệu nhạy cảm).
 
 ## Khi nào kích hoạt (When to Use)
