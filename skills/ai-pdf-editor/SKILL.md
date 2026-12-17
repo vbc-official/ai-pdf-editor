@@ -49,16 +49,16 @@ Nếu người dùng chỉ đưa file PDF mà chưa nêu rõ mục tiêu, mặc 
 - Đếm tổng số trang; nếu > 30 trang, ưu tiên đọc mục lục (TOC) và chia lô xử lý theo từng chương để tránh bỏ sót chi tiết.
 
 ### Bước 2: Tiền xử lý & Trích xuất / OCR (Extraction & OCR)
-- **Với PDF Native**: Trích xuất văn bản theo đúng thứ tự đọc logic (reading order — đặc biệt với bố cục 2–3 cột), loại bỏ ngắt dòng giả ở cuối câu và tách header/footer lặp lại ở mỗi trang.
+- **Với PDF Native**: Trích xuất văn bản theo đúng thứ tự đọc logic (reading order - đặc biệt với bố cục 2-3 cột), loại bỏ ngắt dòng giả ở cuối câu và tách header/footer lặp lại ở mỗi trang.
 - **Với PDF Scan**: Chạy OCR hỗ trợ tiếng Việt (`vi`), cân chỉnh độ nghiêng (deskew), tăng độ tương phản nếu bản scan mờ, và gắn nhãn `[không rõ - cần kiểm tra]` tại các vùng bị dấu đỏ hoặc nếp gấp che khuất.
 - **Với bảng biểu phức tạp** (merged cells, bảng vắt qua nhiều trang): Ghép các phần bảng liên tiếp, chuẩn hóa tiêu đề cột, điền lại giá trị cho các ô gộp nếu xuất sang CSV/Excel và giữ nguyên quy ước số/tiền tệ Việt Nam (`.` ngăn cách hàng nghìn, `,` thập phân hoặc ngược lại theo tài liệu gốc).
 
 ### Bước 3: Thực thi tác vụ chính (Core Processing)
-- **Tóm tắt (Summarize)**: Tạo tóm tắt điều hành (3–5 ý cốt lõi), danh sách việc cần làm (Action Items kèm người phụ trách/hạn chót), các mốc thời gian và số liệu tài chính trọng yếu.
-- **Chuyển đổi (Convert)**: Dựng lại phân cấp tiêu đề (`H1`–`H3`), danh sách, ghi chú chân trang sang Markdown hoặc cấu trúc sẵn sàng xuất Word `.docx`, không dính ký tự rác.
+- **Tóm tắt (Summarize)**: Tạo tóm tắt điều hành (3-5 ý cốt lõi), danh sách việc cần làm (Action Items kèm người phụ trách/hạn chót), các mốc thời gian và số liệu tài chính trọng yếu.
+- **Chuyển đổi (Convert)**: Dựng lại phân cấp tiêu đề (`H1`-`H3`), danh sách, ghi chú chân trang sang Markdown hoặc cấu trúc sẵn sàng xuất Word `.docx`, không dính ký tự rác.
 - **Biên tập (Merge / Split / Redact)**:
   - Lập kế hoạch gộp nhiều tệp theo thứ tự logic hoặc tách theo dải trang / chương.
-  - Với **Redaction**: Liệt kê chính xác các trường PII/nhạy cảm (số CCCD, số tài khoản, đơn giá nội bộ) và áp dụng nguyên tắc che vĩnh viễn (flatten/rasterize vùng che hoặc xóa text object — tuyệt đối không chỉ vẽ hộp đen phủ lên lớp chữ).
+  - Với **Redaction**: Liệt kê chính xác các trường PII/nhạy cảm (số CCCD, số tài khoản, đơn giá nội bộ) và áp dụng nguyên tắc che vĩnh viễn (flatten/rasterize vùng che hoặc xóa text object - tuyệt đối không chỉ vẽ hộp đen phủ lên lớp chữ).
 
 ### Bước 4: Hậu kiểm ngôn ngữ & Đối chiếu số liệu (Post-processing & Verification)
 - Rà soát chính tả tiếng Việt do lỗi OCR hay gặp (`l/I/1`, `o/0`, `đ/d`, nhầm dấu hỏi `?` và dấu ngã `~`, mất dấu mũ `â/ê/ô/ơ/ư`).
@@ -68,7 +68,7 @@ Nếu người dùng chỉ đưa file PDF mà chưa nêu rõ mục tiêu, mặc 
 
 | Định dạng đích | Khi nào nên chọn | Lưu ý bảo toàn cấu trúc |
 | :--- | :--- | :--- |
-| **Markdown (`.md`)** | Lưu wiki, Notion, tóm tắt nhanh | Giữ phân cấp `H1`–`H3`, bảng Markdown chuẩn |
+| **Markdown (`.md`)** | Lưu wiki, Notion, tóm tắt nhanh | Giữ phân cấp `H1`-`H3`, bảng Markdown chuẩn |
 | **Word (`.docx`)** | Cần chỉnh sửa câu chữ, ký duyệt lại | Tách header/footer lặp, khôi phục đoạn văn liền mạch |
 | **CSV / Excel (`.xlsx`)** | Cần tính toán, lọc bảng giá/hóa đơn | Tách riêng cột đơn vị tính & số lượng, chuẩn hóa ngày `DD/MM/YYYY` |
 | **PDF biên tập** | Gộp, tách trang, hoặc che thông tin mật | Luôn thao tác trên bản sao, flatten lớp chữ khi redact |
@@ -85,7 +85,7 @@ Tùy theo tác vụ, đầu ra được trình bày theo khung chuẩn sau:
 1. **Thông tin tệp & Chế độ xử lý**:
    - Tên file, tổng số trang, phân loại PDF (Native / Scan OCR), phạm vi trang đã xử lý.
 2. **Tóm tắt điều hành (Executive Summary)** *(nếu tóm tắt)*:
-   - Mục đích tài liệu & 3–5 kết luận cốt lõi.
+   - Mục đích tài liệu & 3-5 kết luận cốt lõi.
    - Bảng **Action Items**: `| STT | Hạng mục công việc | Phụ trách | Thời hạn | Ghi chú |`.
 3. **Nội dung / Bảng biểu đã trích xuất hoặc chuyển đổi**:
    - Văn bản sạch định dạng Markdown hoặc khối code CSV/JSON sẵn sàng dán vào Excel.

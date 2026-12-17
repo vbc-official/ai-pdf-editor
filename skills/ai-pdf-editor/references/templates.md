@@ -8,7 +8,7 @@ Tài liệu này cung cấp các mẫu cấu trúc đầu ra, prompt tái sử d
 
 ```markdown
 # Báo cáo tóm tắt tài liệu: {{ten_file_pdf}}
-- **Loại PDF**: {{Native / Scan OCR}} | **Phạm vi**: Trang {{tu_trang}}–{{den_trang}} / {{tong_trang}}
+- **Loại PDF**: {{Native / Scan OCR}} | **Phạm vi**: Trang {{tu_trang}}-{{den_trang}} / {{tong_trang}}
 - **Chủ đề chính**: {{tom_tat_1_cau}}
 
 ## 1. Tóm tắt điều hành (Executive Summary)
@@ -57,7 +57,7 @@ STT,Mã hàng,Tên hàng hóa / Dịch vụ,ĐVT,Số lượng,Đơn giá (VNĐ)
 
 ## Ví dụ thực tế (Worked Vietnamese Example)
 
-**Tình huống**: Nhân viên văn phòng nhận file scan `Bien_ban_hop_giao_ban_Q3.pdf` (8 trang, có 1 bảng phân bổ ngân sách vắt qua trang 4–5) và cần tóm tắt để gửi sếp + lấy bảng ngân sách vào Excel.
+**Tình huống**: Nhân viên văn phòng nhận file scan `Bien_ban_hop_giao_ban_Q3.pdf` (8 trang, có 1 bảng phân bổ ngân sách vắt qua trang 4-5) và cần tóm tắt để gửi sếp + lấy bảng ngân sách vào Excel.
 
 **Đầu ra chuẩn theo kỹ năng `ai-pdf-editor`**:
 
@@ -75,7 +75,7 @@ STT,Mã hàng,Tên hàng hóa / Dịch vụ,ĐVT,Số lượng,Đơn giá (VNĐ)
 > | 2 | Lập kế hoạch phân bổ 150 triệu Marketing B2B | Phòng Marketing | 10/10/2026 | Trình duyệt trước khi chi |
 > | 3 | Đối chiếu công nợ quá hạn trên 60 ngày | Phòng Kế toán | 08/10/2026 | `[Trang 6 có dấu mộc đè số, cần kiểm tra lại]` |
 >
-> **3. Bảng ngân sách trích xuất (đã nối trang 4–5)**:
+> **3. Bảng ngân sách trích xuất (đã nối trang 4-5)**:
 > ```csv
 > STT,Hạng mục chi,Ngân sách duyệt (VNĐ),Đã giải ngân (VNĐ),Còn lại (VNĐ)
 > 1,"Quảng cáo B2B",350000000,200000000,150000000
