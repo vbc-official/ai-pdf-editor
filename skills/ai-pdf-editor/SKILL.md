@@ -1,15 +1,7 @@
 ---
 name: ai-pdf-editor
-description: Chỉnh sửa, chuyển đổi, trích xuất và tóm tắt tài liệu PDF (native & scan/OCR) giữ nguyên dấu tiếng Việt và bố cục bảng biểu. Dùng khi cần tóm tắt điều hành, trích bảng sang Excel/CSV, chuyển PDF sang Word/Markdown, hoặc gộp/tách/che thông tin nhạy cảm (redact).
-metadata:
-  code: "AI-09"
-  title: "AI PDF Editor"
-  group: "Tiềm năng"
-  priority: 6
-  target_users: "Nhân viên văn phòng"
-  score: 5
-  menu_categories: ["Popular", "Documents"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI PDF Editor: Chỉnh sửa, chuyển đổi, trích xuất và tóm tắt tài liệu PDF (native & scan/OCR) giữ nguyên dấu tiếng Việt và bố cục bảng biểu. Dùng khi cần tóm tắt điều hành, trích bảng sang Excel/CSV, chuyển PDF sang Word/Markdown, hoặc gộp/tách/che thông tin nhạy cảm (redact).
 ---
 
 # AI PDF Editor
