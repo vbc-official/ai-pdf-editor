@@ -57,6 +57,14 @@ Copy `skills/ai-pdf-editor/` into `~/.gemini/config/skills/`, `~/.claude/skills/
 - *"Trích xuất bảng biểu & số liệu: Lấy bảng giá, danh sách nhân sự, bảng kê hóa đơn từ PDF sang CSV/Excel mà không bị vỡ cột hay lỗi font tiếng Việt"*
 - *"Chuyển đổi định dạng (Conversion): Chuyển PDF sang Markdown (để lưu tri thức/wiki), Word .docx (để chỉnh sửa tiếp) hoặc JSON/CSV có cấu trúc"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Edit, convert, and summarize PDF documents
+- **Target Audience:** Office Staff
+- **Operating Manual:** See [skills/ai-pdf-editor/SKILL.md](./skills/ai-pdf-editor/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-pdf-editor to edit, convert, and summarize PDF documents."*
+
 ---
 
 ## License / Giấy phép
